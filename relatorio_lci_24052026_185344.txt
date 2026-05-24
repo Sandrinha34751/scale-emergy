@@ -1,0 +1,51 @@
+=========================================================
+          SIMULAÇÃO EXPERIMENTAL DE FLUXOS DINÂMICOS       
+          SISTEMA SCALE - EMISSÃO EM: 24/05/2026 15:38:06        
+=========================================================
+
+Modo Operacional: Parâmetros Randômicos de Ciclo de Vida
+Métrica Padrão: Solar Energy Joules (sej)
+
+---------------------------------------------------------
+ 🎲 [01] FLUXO SIMULADO: Radiação Solar
+   │  Massa/Energia Randômica: 15,744.66
+   │  Transformidade Sorteada: 105,667.91 sej/u
+   └─► Memória Emergética Equivalente: 1,663,705,315.86 sej
+---------------------------------------------------------
+ 🎲 [02] FLUXO SIMULADO: Células Eólicas
+   │  Massa/Energia Randômica: 47,973.87
+   │  Transformidade Sorteada: 69,079.49 sej/u
+   └─► Memória Emergética Equivalente: 3,314,010,472.93 sej
+---------------------------------------------------------
+ 🎲 [03] FLUXO SIMULADO: Energia Geotérmica
+   │  Massa/Energia Randômica: 56,729.53
+   │  Transformidade Sorteada: 68,229.01 sej/u
+   └─► Memória Emergética Equivalente: 3,870,599,669.67 sej
+---------------------------------------------------------
+ 🎲 [04] FLUXO SIMULADO: Nutrientes Solo
+   │  Massa/Energia Randômica: 66,564.57
+   │  Transformidade Sorteada: 97,831.31 sej/u
+   └─► Memória Emergética Equivalente: 6,512,099,082.69 sej
+---------------------------------------------------------
+ 🎲 [05] FLUXO SIMULADO: Biomassa
+   │  Massa/Energia Randômica: 54,633.31
+   │  Transformidade Sorteada: 5,434.09 sej/u
+   └─► Memória Emergética Equivalente: 296,882,323.54 sej
+---------------------------------------------------------
+ 🎲 [06] FLUXO SIMULADO: Precipitação
+   │  Massa/Energia Randômica: 12,443.29
+   │  Transformidade Sorteada: 72,493.06 sej/u
+   └─► Memória Emergética Equivalente: 902,052,168.57 sej
+---------------------------------------------------------
+ 🎲 [07] FLUXO SIMULADO: Eletricidade Grid
+   │  Massa/Energia Randômica: 74,935.82
+   │  Transformidade Sorteada: 118,087.92 sej/u
+   └─► Memória Emergética Equivalente: 8,849,015,117.29 sej
+---------------------------------------------------------
+
+=========================================================
+ RESUMO CONSOLIDADO DO BALANÇO DO ECOSSISTEMA
+=========================================================
+  ▪ COMPILAÇÃO DA ÁLGEBRA: 7 fluxos computados.
+  ▪ EMERGIA ACUMULADA DO SISTEMA: 25,408,364,150.54 sej
+=========================================================

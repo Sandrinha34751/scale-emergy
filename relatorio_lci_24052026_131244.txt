@@ -1,0 +1,46 @@
+=========================================================
+          SIMULAÇÃO EXPERIMENTAL DE FLUXOS DINÂMICOS       
+          SISTEMA SCALE - EMISSÃO EM: 24/05/2026 13:09:59        
+=========================================================
+
+Modo Operacional: Parâmetros Randômicos de Ciclo de Vida
+Métrica Padrão: Solar Energy Joules (sej)
+
+---------------------------------------------------------
+ 🎲 [01] FLUXO SIMULADO: Células Eólicas
+   │  Massa/Energia Randômica: 53,598.58
+   │  Transformidade Sorteada: 117,029.83 sej/u
+   └─► Memória Emergética Equivalente: 6,272,632,705.64 sej
+---------------------------------------------------------
+ 🎲 [02] FLUXO SIMULADO: Energia Geotérmica
+   │  Massa/Energia Randômica: 68,747.12
+   │  Transformidade Sorteada: 19,471.93 sej/u
+   └─► Memória Emergética Equivalente: 1,338,639,108.34 sej
+---------------------------------------------------------
+ 🎲 [03] FLUXO SIMULADO: Biomassa
+   │  Massa/Energia Randômica: 68,069.41
+   │  Transformidade Sorteada: 34,056.50 sej/u
+   └─► Memória Emergética Equivalente: 2,318,205,861.66 sej
+---------------------------------------------------------
+ 🎲 [04] FLUXO SIMULADO: Nutrientes Solo
+   │  Massa/Energia Randômica: 72,773.16
+   │  Transformidade Sorteada: 76,223.88 sej/u
+   └─► Memória Emergética Equivalente: 5,547,052,615.06 sej
+---------------------------------------------------------
+ 🎲 [05] FLUXO SIMULADO: Eletricidade Grid
+   │  Massa/Energia Randômica: 25,217.64
+   │  Transformidade Sorteada: 57,095.53 sej/u
+   └─► Memória Emergética Equivalente: 1,439,814,521.15 sej
+---------------------------------------------------------
+ 🎲 [06] FLUXO SIMULADO: Radiação Solar
+   │  Massa/Energia Randômica: 68,467.14
+   │  Transformidade Sorteada: 25,855.37 sej/u
+   └─► Memória Emergética Equivalente: 1,770,243,237.54 sej
+---------------------------------------------------------
+
+=========================================================
+ RESUMO CONSOLIDADO DO BALANÇO DO ECOSSISTEMA
+=========================================================
+  ▪ COMPILAÇÃO DA ÁLGEBRA: 6 fluxos computados.
+  ▪ EMERGIA ACUMULADA DO SISTEMA: 18,686,588,049.40 sej
+=========================================================

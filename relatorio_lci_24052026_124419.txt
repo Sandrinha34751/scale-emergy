@@ -1,0 +1,36 @@
+=========================================================
+          SIMULAÇÃO EXPERIMENTAL DE FLUXOS DINÂMICOS       
+          SISTEMA SCALE - EMISSÃO EM: 24/05/2026 12:17:58        
+=========================================================
+
+Modo Operacional: Parâmetros Randômicos de Ciclo de Vida
+Métrica Padrão: Solar Energy Joules (sej)
+
+---------------------------------------------------------
+ 🎲 [01] FLUXO SIMULADO: Biomassa
+   │  Massa/Energia Randômica: 35,917.79
+   │  Transformidade Sorteada: 102,533.41 sej/u
+   └─► Memória Emergética Equivalente: 3,682,773,488.36 sej
+---------------------------------------------------------
+ 🎲 [02] FLUXO SIMULADO: Precipitação
+   │  Massa/Energia Randômica: 11,012.39
+   │  Transformidade Sorteada: 17,303.12 sej/u
+   └─► Memória Emergética Equivalente: 190,548,705.66 sej
+---------------------------------------------------------
+ 🎲 [03] FLUXO SIMULADO: Energia Geotérmica
+   │  Massa/Energia Randômica: 31,031.51
+   │  Transformidade Sorteada: 35,425.62 sej/u
+   └─► Memória Emergética Equivalente: 1,099,310,481.29 sej
+---------------------------------------------------------
+ 🎲 [04] FLUXO SIMULADO: Células Eólicas
+   │  Massa/Energia Randômica: 39,664.19
+   │  Transformidade Sorteada: 106,864.95 sej/u
+   └─► Memória Emergética Equivalente: 4,238,711,681.14 sej
+---------------------------------------------------------
+
+=========================================================
+ RESUMO CONSOLIDADO DO BALANÇO DO ECOSSISTEMA
+=========================================================
+  ▪ COMPILAÇÃO DA ÁLGEBRA: 4 fluxos computados.
+  ▪ EMERGIA ACUMULADA DO SISTEMA: 9,211,344,356.45 sej
+=========================================================

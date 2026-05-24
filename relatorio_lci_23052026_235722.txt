@@ -1,0 +1,51 @@
+=========================================================
+          RELATÓRIO TÉCNICO DE ENGENHARIA DE MATRIZES      
+          SISTEMA SCALE - EMISSÃO EM: 23/05/2026 23:48:26        
+=========================================================
+
+Origem do Inventário: exemplo.csv
+Métrica Padrão: Solar Energy Joules (sej)
+
+---------------------------------------------------------
+ ◆ [01] FLUXO DO ECOSSISTEMA: Radiação Solar
+   │  Massa/Energia inserida: 5,000.00
+   │  Transformidade Unitária: 1.00 sej/u
+   └─► Memória Emergética Equivalente: 5,000.00 sej
+---------------------------------------------------------
+ ◆ [02] FLUXO DO ECOSSISTEMA: Precipitação
+   │  Massa/Energia inserida: 1,200.00
+   │  Transformidade Unitária: 25,000.00 sej/u
+   └─► Memória Emergética Equivalente: 30,000,000.00 sej
+---------------------------------------------------------
+ ◆ [03] FLUXO DO ECOSSISTEMA: Biomassa
+   │  Massa/Energia inserida: 850.00
+   │  Transformidade Unitária: 18,000.00 sej/u
+   └─► Memória Emergética Equivalente: 15,300,000.00 sej
+---------------------------------------------------------
+ ◆ [04] FLUXO DO ECOSSISTEMA: Energia Geotérmica
+   │  Massa/Energia inserida: 300.00
+   │  Transformidade Unitária: 95,000.00 sej/u
+   └─► Memória Emergética Equivalente: 28,500,000.00 sej
+---------------------------------------------------------
+ ◆ [05] FLUXO DO ECOSSISTEMA: Eletricidade Grid
+   │  Massa/Energia inserida: 1,500.00
+   │  Transformidade Unitária: 4,200.00 sej/u
+   └─► Memória Emergética Equivalente: 6,300,000.00 sej
+---------------------------------------------------------
+ ◆ [06] FLUXO DO ECOSSISTEMA: Nutrientes Solo
+   │  Massa/Energia inserida: 700.00
+   │  Transformidade Unitária: 15,000.00 sej/u
+   └─► Memória Emergética Equivalente: 10,500,000.00 sej
+---------------------------------------------------------
+ ◆ [07] FLUXO DO ECOSSISTEMA: Células Eólicas
+   │  Massa/Energia inserida: 400.00
+   │  Transformidade Unitária: 32,000.00 sej/u
+   └─► Memória Emergética Equivalente: 12,800,000.00 sej
+---------------------------------------------------------
+
+=========================================================
+ RESUMO CONSOLIDADO DO BALANÇO DO ECOSSISTEMA
+=========================================================
+  ▪ COMPILAÇÃO DA ÁLGEBRA: 7 fluxos computados.
+  ▪ EMERGIA ACUMULADA DO SISTEMA: 103,405,000.00 sej
+=========================================================

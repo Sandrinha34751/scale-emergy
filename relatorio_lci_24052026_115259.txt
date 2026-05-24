@@ -1,0 +1,81 @@
+=========================================================
+          RELATÓRIO TÉCNICO DE ENGENHARIA DE MATRIZES      
+          SISTEMA SCALE - EMISSÃO EM: 24/05/2026 11:51:05        
+=========================================================
+
+Origem do Inventário: exemplo.csv
+Métrica Padrão: Solar Energy Joules (sej)
+
+---------------------------------------------------------
+ ◆ [01] FLUXO DO ECOSSISTEMA: Água Industrial
+   │  Massa/Energia inserida: 7,687.00
+   │  Transformidade Unitária: 78,346.00 sej/u
+   └─► Memória Emergética Equivalente: 602,245,702.00 sej
+---------------------------------------------------------
+ ◆ [02] FLUXO DO ECOSSISTEMA: Energia Solar
+   │  Massa/Energia inserida: 4,092.00
+   │  Transformidade Unitária: 85,528.00 sej/u
+   └─► Memória Emergética Equivalente: 349,980,576.00 sej
+---------------------------------------------------------
+ ◆ [03] FLUXO DO ECOSSISTEMA: Biocombustível
+   │  Massa/Energia inserida: 1,929.00
+   │  Transformidade Unitária: 77,837.00 sej/u
+   └─► Memória Emergética Equivalente: 150,147,573.00 sej
+---------------------------------------------------------
+ ◆ [04] FLUXO DO ECOSSISTEMA: Vapor Térmico
+   │  Massa/Energia inserida: 2,130.00
+   │  Transformidade Unitária: 27,517.00 sej/u
+   └─► Memória Emergética Equivalente: 58,611,210.00 sej
+---------------------------------------------------------
+ ◆ [05] FLUXO DO ECOSSISTEMA: Resíduos Orgânicos
+   │  Massa/Energia inserida: 2,399.00
+   │  Transformidade Unitária: 57,994.00 sej/u
+   └─► Memória Emergética Equivalente: 139,127,606.00 sej
+---------------------------------------------------------
+ ◆ [06] FLUXO DO ECOSSISTEMA: Energia Hidrelétrica
+   │  Massa/Energia inserida: 6,486.00
+   │  Transformidade Unitária: 48,207.00 sej/u
+   └─► Memória Emergética Equivalente: 312,670,602.00 sej
+---------------------------------------------------------
+ ◆ [07] FLUXO DO ECOSSISTEMA: Gás Natural
+   │  Massa/Energia inserida: 4,086.00
+   │  Transformidade Unitária: 83,871.00 sej/u
+   └─► Memória Emergética Equivalente: 342,696,906.00 sej
+---------------------------------------------------------
+ ◆ [08] FLUXO DO ECOSSISTEMA: Biomassa Florestal
+   │  Massa/Energia inserida: 5,320.00
+   │  Transformidade Unitária: 21,500.00 sej/u
+   └─► Memória Emergética Equivalente: 114,380,000.00 sej
+---------------------------------------------------------
+ ◆ [09] FLUXO DO ECOSSISTEMA: Radiação Ultravioleta
+   │  Massa/Energia inserida: 8,900.00
+   │  Transformidade Unitária: 950.00 sej/u
+   └─► Memória Emergética Equivalente: 8,455,000.00 sej
+---------------------------------------------------------
+ ◆ [10] FLUXO DO ECOSSISTEMA: Energia Nuclear
+   │  Massa/Energia inserida: 320.00
+   │  Transformidade Unitária: 120,000.00 sej/u
+   └─► Memória Emergética Equivalente: 38,400,000.00 sej
+---------------------------------------------------------
+ ◆ [11] FLUXO DO ECOSSISTEMA: Água Subterrânea
+   │  Massa/Energia inserida: 2,870.00
+   │  Transformidade Unitária: 18,750.00 sej/u
+   └─► Memória Emergética Equivalente: 53,812,500.00 sej
+---------------------------------------------------------
+ ◆ [12] FLUXO DO ECOSSISTEMA: Resíduos Químicos
+   │  Massa/Energia inserida: 1,420.00
+   │  Transformidade Unitária: 66,400.00 sej/u
+   └─► Memória Emergética Equivalente: 94,288,000.00 sej
+---------------------------------------------------------
+ ◆ [13] FLUXO DO ECOSSISTEMA: Painéis Fotovoltaicos
+   │  Massa/Energia inserida: 975.00
+   │  Transformidade Unitária: 45,600.00 sej/u
+   └─► Memória Emergética Equivalente: 44,460,000.00 sej
+---------------------------------------------------------
+
+=========================================================
+ RESUMO CONSOLIDADO DO BALANÇO DO ECOSSISTEMA
+=========================================================
+  ▪ COMPILAÇÃO DA ÁLGEBRA: 13 fluxos computados.
+  ▪ EMERGIA ACUMULADA DO SISTEMA: 2,309,275,675.00 sej
+=========================================================
